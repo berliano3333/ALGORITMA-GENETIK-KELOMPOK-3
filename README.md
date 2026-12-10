@@ -1,7 +1,7 @@
 # ALGORITMA-GENETIK-KELOMPOK-3
 
-1	I Putu Yoga Sastrawan	2430105030009
-2	Damara Reynaldi	2430105030025
-3	Berliano	2430105030028
-4	Geo Kendra	2430205030013
-5	Indra Bima Junio Saputra	2430305030028
+1.	I Putu Yoga Sastrawan	2430105030009
+2.	Damara Reynaldi	2430105030025
+3.	Berliano	2430105030028
+4.	Geo Kendra	2430205030013
+5.	Indra Bima Junio Saputra	2430305030028
