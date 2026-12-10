@@ -1,0 +1,5 @@
+konfigurasi,run_sukses,fitness_terbaik_rata2,gen_valid_rata2,gen_valid_min,gen_valid_max,waktu_rata2_detik
+roulette+satu_titik,9/10,0.95,236.7,143,402,0.412
+roulette+uniform,10/10,1.0,214.1,116,315,0.319
+turnamen+satu_titik,10/10,1.0,65.0,46,128,0.1
+turnamen+uniform,10/10,1.0,55.5,38,77,0.082
