@@ -1,0 +1,62 @@
+﻿Hari,Jam,Ruang,Kode,Mata Kuliah,Kelas,Jenis,Semester,Kelompok,Dosen,Mahasiswa
+Senin,07.00-09.30,FT3,1DCP313032P,Prak. Jaringan Komputer,B,Praktikum,3,Sem 3-B,"Christian Novan, M.Eng",47
+Senin,07.00-09.30,FT5,1DCP206020,Metodologi Penelitian,B,Teori,5,Sem 5-B,"Devi Karolita, S.Kom., M.Kom., Ph.D.; Drs. Jadiaman Parhusip, M. Kom.",42
+Senin,07.00-09.30,GKTA-LT5,1DCP206020,Metodologi Penelitian,A,Teori,5,Sem 5-A,"Felicia Sylviana, S.T., M.M.; Purmasari, S.T., M.T.",42
+Senin,09.30-12.00,FT3,1DCP223030,Interaksi Manusia dan Komputer,B,Teori,3,Sem 3-B,"Licantik, S.Kom., M.Kom.; Deddy Ronaldo, S.T., M.T.",47
+Senin,09.30-12.00,FT4,1DCP905030,Keamanan Data dan Informasi,B,Teori,5,Sem 5-B,"Septian Geges, S.Kom., M.Kom.; Christian Novan, M.Eng",6
+Senin,09.30-12.00,FT6,1DCP081032,Algoritma dan Pemrograman I,A,Teori,1,Sem 1-A,"Widiatry, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",46
+Senin,09.30-12.00,FT9,1DCP905030,Keamanan Data dan Informasi,A,Teori,5,Sem 5-A,"Agus Sehatman Saragih, S.T., M.Eng.; Liyando Hermawan Hasibuan, S.T., M.Kom.",6
+Senin,09.30-12.00,GKTA-LT4,1DCP223030,Interaksi Manusia dan Komputer,A,Teori,3,Sem 3-A,"Devi Karolita, S.Kom., M.Kom., Ph.D.; Felicia Sylviana, S.T., M.M.",47
+Senin,09.30-12.00,GKTA-LT5,1DCP081032,Algoritma dan Pemrograman I,B,Teori,1,Sem 1-B,"Abertun Sagit Sahay, S.T., M.Eng.; Tomas Leonardo, S.T., M.T.I.",46
+Senin,12.00-14.30,FT3,1DCP313032P,Prak. Jaringan Komputer,A,Praktikum,3,Sem 3-A,"Liyando Hermawan Hasibuan, S.T., M.Kom.",47
+Senin,12.00-14.30,FT4,1DCP213032P,Prak. Pemrograman Berorientasi Objek,B,Praktikum,3,Sem 3-B,"Purmasari, S.T., M.T.",46
+Senin,12.00-14.30,FT5,1DCP541030,Logika Diskrit,A,Teori,1,Sem 1-A,"Widiatry, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",48
+Senin,12.00-14.30,FT9,1DCP717030,Penjaminan Mutu Perangkat Lunak,-,Teori,7,Sem 7,"Deddy Ronaldo, S.T., M.T.; Drs. Jadiaman Parhusip, M. Kom.",4
+Senin,12.00-14.30,GKTA-LT5,1DCP541030,Logika Diskrit,B,Teori,1,Sem 1-B,"Efrans Christian, S.T., M.T.; Christian Novan, M.Eng",48
+Senin,14.30-17.00,FT4,1DCP561030,Arsitektur dan Organisasi Komputer,B,Teori,1,Sem 1-B,"Rony Teguh, S.Kom., M.T., Ph.D.; Purmasari, S.T., M.T.",45
+Senin,14.30-17.00,FT9,1DCP561030,Arsitektur dan Organisasi Komputer,A,Teori,1,Sem 1-A,"Drs. Jadiaman Parhusip, M. Kom.; Licantik, S.Kom., M.Kom.",46
+Selasa,07.00-09.30,FT3,1DCP925032,Pengolahan Citra Digital,A,Teori,5,Sem 5-A,"Deddy Ronaldo, S.T., M.T.; Novera Kristianti, S.T., M.T.",44
+Selasa,07.00-09.30,FT5,1DCP925032,Pengolahan Citra Digital,B,Teori,5,Sem 5-B,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Tomas Leonardo, S.T., M.T.I.",44
+Selasa,07.00-09.30,FT8,1DCP727030,Requirement Engineering,-,Teori,7,Sem 7,"Ressa Priskila, S.T., M.T.; Enny Dwi Oktaviani, S.Kom., M.Kom.",102
+Selasa,09.30-12.00,FT5,1DCP707030,Deep Learning,-,Teori,7,Sem 7,"Novera Kristianti, S.T., M.T.",35
+Selasa,09.30-12.00,FT6,1DCP946030,Analisis dan Desain Perangkat Lunak,A,Teori,5,Sem 5-A,"Ressa Priskila, S.T., M.T.; Abertun Sagit Sahay, S.T., M.Eng.",40
+Selasa,09.30-12.00,FT9,1DCP213032,Pemrograman Berorientasi Objek,B,Teori,3,Sem 3-B,"Efrans Christian, S.T., M.T.; Purmasari, S.T., M.T.",46
+Selasa,09.30-12.00,GKTA-LT4,1DCP946030,Analisis dan Desain Perangkat Lunak,B,Teori,5,Sem 5-B,"Deddy Ronaldo, S.T., M.T.; Licantik, S.Kom., M.Kom.",39
+Selasa,09.30-12.00,GKTA-LT5,1DCP213032,Pemrograman Berorientasi Objek,A,Teori,3,Sem 3-A,"Widiatry, S.T., M.T.; Tomas Leonardo, S.T., M.T.I.",47
+Selasa,12.00-14.30,FT3,1DCP531030,Pengantar Teknik Informatika,B,Teori,1,Sem 1-B,"Drs. Jadiaman Parhusip, M. Kom.; Purmasari, S.T., M.T.",46
+Selasa,12.00-14.30,FT6,1DCP571032P,Prak. Basis Data I,B,Praktikum,3,Sem 3-B,"Nova Noor Kamala Sari, S.T., M.Kom.",46
+Selasa,12.00-14.30,GKTA-LT4,1DCP531030,Pengantar Teknik Informatika,A,Teori,1,Sem 1-A,"Felicia Sylviana, S.T., M.M.; Licantik, S.Kom., M.Kom.",47
+Selasa,12.00-14.30,GKTA-LT5,1DCP213032P,Prak. Pemrograman Berorientasi Objek,A,Praktikum,3,Sem 3-A,"Tomas Leonardo, S.T., M.T.I.",47
+Selasa,14.30-17.00,FT5,1DCP171030,Aljabar Linear Matriks,B,Teori,1,Sem 1-B,"Enny Dwi Oktaviani, S.Kom., M.Kom.; Widiatry, S.T., M.T.",46
+Selasa,14.30-17.00,GKTA-LT4,1DCP171030,Aljabar Linear Matriks,A,Teori,1,Sem 1-A,"Felicia Sylviana, S.T., M.M.; Purmasari, S.T., M.T.",47
+Rabu,07.00-09.30,GKTA-LT4,1DCP925032P,Prak. Pengolahan Citra Digital,B,Praktikum,5,Sem 5-B,"Tomas Leonardo, S.T., M.T.I.",44
+Rabu,09.30-12.00,FT3,1DCP855030,Jaringan Syaraf Tiruan,A,Teori,5,Sem 5-A,"Septian Geges, S.Kom., M.Kom.; Novera Kristianti, S.T., M.T.",42
+Rabu,09.30-12.00,FT4,1DCP913030,Kompleksitas Algoritma,B,Teori,3,Sem 3-B,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.; Liyando Hermawan Hasibuan, S.T., M.Kom.",47
+Rabu,09.30-12.00,FT5,1DCP855030,Jaringan Syaraf Tiruan,B,Teori,5,Sem 5-B,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Rony Teguh, S.Kom., M.T., Ph.D.",41
+Rabu,09.30-12.00,FT8,1DCP737030,Administrasi Basis Data,-,Teori,7,Sem 7,"Devi Karolita, S.Kom., M.Kom., Ph.D.",104
+Rabu,09.30-12.00,FT9,1DCP913030,Kompleksitas Algoritma,A,Teori,3,Sem 3-A,"Agus Sehatman Saragih, S.T., M.Eng.; Tomas Leonardo, S.T., M.T.I.",48
+Rabu,12.00-14.30,FT3,1DCP111032P,Prak. Sistem Digital,A,Praktikum,1,Sem 1-A,"Agus Sehatman Saragih, S.T., M.Eng.",47
+Rabu,12.00-14.30,FT6,1DCP623030,Kecerdasan Buatan,A,Teori,3,Sem 3-A,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.; Novera Kristianti, S.T., M.T.",47
+Rabu,12.00-14.30,FT9,1DCP623030,Kecerdasan Buatan,B,Teori,3,Sem 3-B,"Rony Teguh, S.Kom., M.T., Ph.D.; Ressa Priskila, S.T., M.T.",47
+Rabu,12.00-14.30,GKTA-LT4,1DCP111032P,Prak. Sistem Digital,B,Praktikum,1,Sem 1-B,"Liyando Hermawan Hasibuan, S.T., M.Kom.",46
+Rabu,14.30-17.00,FT4,1DCP081032P,Prak. Algoritma dan Pemrograman I,B,Praktikum,1,Sem 1-B,"Tomas Leonardo, S.T., M.T.I.",46
+Kamis,07.00-09.30,AUDIT,1DCP051020,Kalkulus I,-,Teori,1,Sem 1-A; Sem 1-B,"Abertun Sagit Sahay, S.T., M.Eng.; Rony Teguh, S.Kom., M.T., Ph.D.",95
+Kamis,07.00-09.30,FT5,1DCP313032,Jaringan Komputer,B,Teori,3,Sem 3-B,"Septian Geges, S.Kom., M.Kom.; Christian Novan, M.Eng",47
+Kamis,07.00-09.30,FT7,1DCP987030,Visualisasi Data,-,Teori,7,Sem 7,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",99
+Kamis,07.00-09.30,FT9,1DCP313032,Jaringan Komputer,A,Teori,3,Sem 3-A,"Agus Sehatman Saragih, S.T., M.Eng.; Liyando Hermawan Hasibuan, S.T., M.Kom.",47
+Kamis,09.30-12.00,FT4,1DCP111032,Sistem Digital,A,Teori,1,Sem 1-A,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Agus Sehatman Saragih, S.T., M.Eng.",47
+Kamis,09.30-12.00,FT6,1DCP111032,Sistem Digital,B,Teori,1,Sem 1-B,"Septian Geges, S.Kom., M.Kom.; Liyando Hermawan Hasibuan, S.T., M.Kom.",46
+Kamis,09.30-12.00,FT7,1DCP523020,Bahasa Inggris,-,Teori,3,Sem 3-A; Sem 3-B,"Muhammad Rezeki, S.Pd.I., M.Pd",91
+Kamis,09.30-12.00,GKTA-LT4,1DCU105020,Pancasila,-,Teori,5,Sem 5-A; Sem 5-B,"Dody Ariyantho Kusma Wijaya, S.Hut., M.Si.",28
+Kamis,12.00-14.30,FT4,1DCP685032,Data Mining,A,Teori,5,Sem 5-A,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Ariesta Lestari, S.Kom., M.Cs., Ph.D.",43
+Kamis,12.00-14.30,FT6,1DCP571032P,Prak. Basis Data I,A,Praktikum,3,Sem 3-A,"Christian Novan, M.Eng",47
+Kamis,12.00-14.30,GKTA-LT5,1DCP685032,Data Mining,B,Teori,5,Sem 5-B,"Efrans Christian, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",43
+Jumat,07.00-09.30,FT4,1DCP571032,Basis Data I,B,Teori,3,Sem 3-B,"Efrans Christian, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",46
+Jumat,07.00-09.30,FT5,1DCP571032,Basis Data I,A,Teori,3,Sem 3-A,"Devi Karolita, S.Kom., M.Kom., Ph.D.; Christian Novan, M.Eng",47
+Jumat,07.00-09.30,FT9,1DCP787030,Algoritma Genetik (MKP),-,Teori,7,Sem 7,"Novera Kristianti, S.T., M.T.",3
+Jumat,09.30-12.00,FT4,1DCU053020,Agama Katolik,-,Teori,3,Sem 3-A; Sem 3-B,"Dr. Yosep, S.Hut., M.Si.",6
+Jumat,09.30-12.00,FT5,1DCU033020,Agama Islam,-,Teori,3,Sem 3-A; Sem 3-B,"Dr. Syamhudian Noor, S.H.I., M.Ag.",32
+Jumat,09.30-12.00,FT7,1DCU043020,Agama Kristen,-,Teori,3,Sem 3-A; Sem 3-B,"Suryadi, S.Th., M.Pd.",50
+Jumat,09.30-12.00,FT9,1DCP081032P,Prak. Algoritma dan Pemrograman I,A,Praktikum,1,Sem 1-A,"Nova Noor Kamala Sari, S.T., M.Kom.",46
+Jumat,09.30-12.00,GKTA-LT4,1DCP925032P,Prak. Pengolahan Citra Digital,A,Praktikum,5,Sem 5-A,"Novera Kristianti, S.T., M.T.",44
+Jumat,09.30-12.00,GKTA-LT5,1DCU063020,Agama Hindu/Kaharingan,-,Teori,3,Sem 3-A; Sem 3-B,"Dr. Dhanu Pitoyo, M.Si.; Ida Bagus Suryanatha, S.Sos., MA.",1

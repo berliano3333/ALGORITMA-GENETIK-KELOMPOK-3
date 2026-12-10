@@ -1,0 +1,12 @@
+jenis,hari,pihak,kelas_1,jam_1,kelas_2,jam_2,menit_beririsan
+H1 dosen,Senin,"Felicia Sylviana, S.T., M.M.",Aljabar Linear Matriks (A),07.00-09.30,Metodologi Penelitian (A),07.00-09.30,150
+H1 dosen,Senin,"Purmasari, S.T., M.T.",Aljabar Linear Matriks (A),07.00-09.30,Metodologi Penelitian (A),07.00-09.30,150
+H1 dosen,Selasa,"Tomas Leonardo, S.T., M.T.I.",Algoritma dan Pemrograman I (B),09.30-12.00,Pengolahan Citra Digital (B),08.40-11.10,100
+H1 dosen,Selasa,"Felicia Sylviana, S.T., M.M.",Pengantar Teknik Informatika (A),12.00-14.30,Interaksi Manusia dan Komputer (A),12.50-15.20,100
+H1 dosen,Selasa,"Licantik, S.Kom., M.Kom.",Pengantar Teknik Informatika (A),12.00-14.30,Interaksi Manusia dan Komputer (B),12.50-15.20,100
+H1 dosen,Selasa,"Drs. Jadiaman Parhusip, M. Kom.",Pengantar Teknik Informatika (B),12.00-14.30,Penjaminan Mutu Perangkat Lunak,12.00-14.30,150
+H1 dosen,Selasa,"Tomas Leonardo, S.T., M.T.I.",Pemrograman Berorientasi Objek (A),07.00-09.30,Pengolahan Citra Digital (B),08.40-11.10,50
+H1 dosen,Selasa,"Deddy Ronaldo, S.T., M.T.",Interaksi Manusia dan Komputer (B),12.50-15.20,Penjaminan Mutu Perangkat Lunak,12.00-14.30,100
+H1 dosen,Rabu,"Novera Kristianti, S.T., M.T.",Kecerdasan Buatan (A),14.30-17.00,Jaringan Syaraf Tiruan (A),12.50-15.20,50
+H1 dosen,Rabu,"Rony Teguh, S.Kom., M.T., Ph.D.",Kecerdasan Buatan (B),14.30-17.00,Jaringan Syaraf Tiruan (B),12.50-15.20,50
+H1 dosen,Kamis,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",Data Mining (A),10.20-12.50,Visualisasi Data,12.00-14.30,50

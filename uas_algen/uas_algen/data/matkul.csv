@@ -1,0 +1,62 @@
+id,kode,matkul,kelas,jenis,semester,sks,dosen,kelompok,jumlah_mhs,paralel,blok,sumber
+1,1DCP171030,Aljabar Linear Matriks,A,Teori,1,3,"Felicia Sylviana, S.T., M.M.; Purmasari, S.T., M.T.",Sem 1-A,47,1DCP171030,,jadwal
+2,1DCP171030,Aljabar Linear Matriks,B,Teori,1,3,"Enny Dwi Oktaviani, S.Kom., M.Kom.; Widiatry, S.T., M.T.",Sem 1-B,46,1DCP171030,,jadwal
+3,1DCP541030,Logika Diskrit,A,Teori,1,3,"Widiatry, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",Sem 1-A,48,1DCP541030,,jadwal
+4,1DCP541030,Logika Diskrit,B,Teori,1,3,"Efrans Christian, S.T., M.T.; Christian Novan, M.Eng",Sem 1-B,48,1DCP541030,,jadwal
+5,1DCP561030,Arsitektur dan Organisasi Komputer,A,Teori,1,3,"Drs. Jadiaman Parhusip, M. Kom.; Licantik, S.Kom., M.Kom.",Sem 1-A,46,1DCP561030,,jadwal
+6,1DCP561030,Arsitektur dan Organisasi Komputer,B,Teori,1,3,"Rony Teguh, S.Kom., M.T., Ph.D.; Purmasari, S.T., M.T.",Sem 1-B,45,1DCP561030,,jadwal
+7,1DCP081032,Algoritma dan Pemrograman I,A,Teori,1,3,"Widiatry, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",Sem 1-A,46,1DCP081032,,jadwal
+8,1DCP081032,Algoritma dan Pemrograman I,B,Teori,1,3,"Abertun Sagit Sahay, S.T., M.Eng.; Tomas Leonardo, S.T., M.T.I.",Sem 1-B,46,1DCP081032,,jadwal
+9,1DCP531030,Pengantar Teknik Informatika,A,Teori,1,3,"Felicia Sylviana, S.T., M.M.; Licantik, S.Kom., M.Kom.",Sem 1-A,47,1DCP531030,,jadwal
+10,1DCP531030,Pengantar Teknik Informatika,B,Teori,1,3,"Drs. Jadiaman Parhusip, M. Kom.; Purmasari, S.T., M.T.",Sem 1-B,46,1DCP531030,,jadwal
+11,1DCP111032,Sistem Digital,A,Teori,1,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Agus Sehatman Saragih, S.T., M.Eng.",Sem 1-A,47,1DCP111032,,jadwal
+12,1DCP111032,Sistem Digital,B,Teori,1,3,"Septian Geges, S.Kom., M.Kom.; Liyando Hermawan Hasibuan, S.T., M.Kom.",Sem 1-B,46,1DCP111032,,jadwal
+13,1DCP213032,Pemrograman Berorientasi Objek,A,Teori,3,3,"Widiatry, S.T., M.T.; Tomas Leonardo, S.T., M.T.I.",Sem 3-A,47,1DCP213032,,jadwal
+14,1DCP213032,Pemrograman Berorientasi Objek,B,Teori,3,3,"Efrans Christian, S.T., M.T.; Purmasari, S.T., M.T.",Sem 3-B,46,1DCP213032,,jadwal
+15,1DCP223030,Interaksi Manusia dan Komputer,A,Teori,3,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.; Felicia Sylviana, S.T., M.M.",Sem 3-A,47,1DCP223030,,jadwal
+16,1DCP223030,Interaksi Manusia dan Komputer,B,Teori,3,3,"Licantik, S.Kom., M.Kom.; Deddy Ronaldo, S.T., M.T.",Sem 3-B,47,1DCP223030,,jadwal
+17,1DCP913030,Kompleksitas Algoritma,A,Teori,3,3,"Agus Sehatman Saragih, S.T., M.Eng.; Tomas Leonardo, S.T., M.T.I.",Sem 3-A,48,1DCP913030,,jadwal
+18,1DCP913030,Kompleksitas Algoritma,B,Teori,3,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.; Liyando Hermawan Hasibuan, S.T., M.Kom.",Sem 3-B,47,1DCP913030,,jadwal
+19,1DCP623030,Kecerdasan Buatan,A,Teori,3,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.; Novera Kristianti, S.T., M.T.",Sem 3-A,47,1DCP623030,,jadwal
+20,1DCP623030,Kecerdasan Buatan,B,Teori,3,3,"Rony Teguh, S.Kom., M.T., Ph.D.; Ressa Priskila, S.T., M.T.",Sem 3-B,47,1DCP623030,,jadwal
+21,1DCP313032,Jaringan Komputer,A,Teori,3,3,"Agus Sehatman Saragih, S.T., M.Eng.; Liyando Hermawan Hasibuan, S.T., M.Kom.",Sem 3-A,47,1DCP313032,,jadwal
+22,1DCP313032,Jaringan Komputer,B,Teori,3,3,"Septian Geges, S.Kom., M.Kom.; Christian Novan, M.Eng",Sem 3-B,47,1DCP313032,,jadwal
+23,1DCP571032,Basis Data I,A,Teori,3,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.; Christian Novan, M.Eng",Sem 3-A,47,1DCP571032,,jadwal
+24,1DCP571032,Basis Data I,B,Teori,3,3,"Efrans Christian, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",Sem 3-B,46,1DCP571032,,jadwal
+25,1DCP206020,Metodologi Penelitian,A,Teori,5,3,"Felicia Sylviana, S.T., M.M.; Purmasari, S.T., M.T.",Sem 5-A,42,1DCP206020,,jadwal
+26,1DCP206020,Metodologi Penelitian,B,Teori,5,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.; Drs. Jadiaman Parhusip, M. Kom.",Sem 5-B,42,1DCP206020,,jadwal
+27,1DCP946030,Analisis dan Desain Perangkat Lunak,A,Teori,5,3,"Ressa Priskila, S.T., M.T.; Abertun Sagit Sahay, S.T., M.Eng.",Sem 5-A,40,1DCP946030,,jadwal
+28,1DCP946030,Analisis dan Desain Perangkat Lunak,B,Teori,5,3,"Deddy Ronaldo, S.T., M.T.; Licantik, S.Kom., M.Kom.",Sem 5-B,39,1DCP946030,,jadwal
+29,1DCP905030,Keamanan Data dan Informasi,A,Teori,5,3,"Agus Sehatman Saragih, S.T., M.Eng.; Liyando Hermawan Hasibuan, S.T., M.Kom.",Sem 5-A,6,1DCP905030,,jadwal
+30,1DCP905030,Keamanan Data dan Informasi,B,Teori,5,3,"Septian Geges, S.Kom., M.Kom.; Christian Novan, M.Eng",Sem 5-B,6,1DCP905030,,jadwal
+31,1DCP925032,Pengolahan Citra Digital,A,Teori,5,3,"Deddy Ronaldo, S.T., M.T.; Novera Kristianti, S.T., M.T.",Sem 5-A,44,1DCP925032,,jadwal
+32,1DCP925032,Pengolahan Citra Digital,B,Teori,5,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Tomas Leonardo, S.T., M.T.I.",Sem 5-B,44,1DCP925032,,jadwal
+33,1DCP855030,Jaringan Syaraf Tiruan,A,Teori,5,3,"Septian Geges, S.Kom., M.Kom.; Novera Kristianti, S.T., M.T.",Sem 5-A,42,1DCP855030,,jadwal
+34,1DCP855030,Jaringan Syaraf Tiruan,B,Teori,5,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Rony Teguh, S.Kom., M.T., Ph.D.",Sem 5-B,41,1DCP855030,,jadwal
+35,1DCP685032,Data Mining,A,Teori,5,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.; Ariesta Lestari, S.Kom., M.Cs., Ph.D.",Sem 5-A,43,1DCP685032,,jadwal
+36,1DCP685032,Data Mining,B,Teori,5,3,"Efrans Christian, S.T., M.T.; Nova Noor Kamala Sari, S.T., M.Kom.",Sem 5-B,43,1DCP685032,,jadwal
+37,1DCP051020,Kalkulus I,-,Teori,1,2,"Abertun Sagit Sahay, S.T., M.Eng.; Rony Teguh, S.Kom., M.T., Ph.D.",Sem 1-A; Sem 1-B,95,,,jadwal
+38,1DCP523020,Bahasa Inggris,-,Teori,3,2,"Muhammad Rezeki, S.Pd.I., M.Pd",Sem 3-A; Sem 3-B,91,,,jadwal
+39,1DCU043020,Agama Kristen,-,Teori,3,2,"Suryadi, S.Th., M.Pd.",Sem 3-A; Sem 3-B,50,,AGAMA,jadwal
+40,1DCU063020,Agama Hindu/Kaharingan,-,Teori,3,2,"Dr. Dhanu Pitoyo, M.Si.; Ida Bagus Suryanatha, S.Sos., MA.",Sem 3-A; Sem 3-B,1,,AGAMA,jadwal
+41,1DCU053020,Agama Katolik,-,Teori,3,2,"Dr. Yosep, S.Hut., M.Si.",Sem 3-A; Sem 3-B,6,,AGAMA,jadwal
+42,1DCU033020,Agama Islam,-,Teori,3,2,"Dr. Syamhudian Noor, S.H.I., M.Ag.",Sem 3-A; Sem 3-B,32,,AGAMA,jadwal
+43,1DCU105020,Pancasila,-,Teori,5,2,"Dody Ariyantho Kusma Wijaya, S.Hut., M.Si.",Sem 5-A; Sem 5-B,28,,,jadwal
+44,1DCP717030,Penjaminan Mutu Perangkat Lunak,-,Teori,7,3,"Deddy Ronaldo, S.T., M.T.; Drs. Jadiaman Parhusip, M. Kom.",Sem 7,4,,,jadwal
+45,1DCP727030,Requirement Engineering,-,Teori,7,3,"Ressa Priskila, S.T., M.T.; Enny Dwi Oktaviani, S.Kom., M.Kom.",Sem 7,102,,,jadwal
+46,1DCP737030,Administrasi Basis Data,-,Teori,7,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.",Sem 7,104,,,jadwal
+47,1DCP987030,Visualisasi Data,-,Teori,7,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",Sem 7,99,,,jadwal
+48,1DCP707030,Deep Learning,-,Teori,7,3,"Novera Kristianti, S.T., M.T.",Sem 7,35,,,jadwal
+49,1DCP787030,Algoritma Genetik (MKP),-,Teori,7,3,"Novera Kristianti, S.T., M.T.",Sem 7,3,,,jadwal
+50,1DCP081032P,Prak. Algoritma dan Pemrograman I,A,Praktikum,1,1,"Nova Noor Kamala Sari, S.T., M.Kom.",Sem 1-A,46,,,asumsi
+51,1DCP081032P,Prak. Algoritma dan Pemrograman I,B,Praktikum,1,1,"Tomas Leonardo, S.T., M.T.I.",Sem 1-B,46,,,asumsi
+52,1DCP111032P,Prak. Sistem Digital,A,Praktikum,1,1,"Agus Sehatman Saragih, S.T., M.Eng.",Sem 1-A,47,,,asumsi
+53,1DCP111032P,Prak. Sistem Digital,B,Praktikum,1,1,"Liyando Hermawan Hasibuan, S.T., M.Kom.",Sem 1-B,46,,,asumsi
+54,1DCP213032P,Prak. Pemrograman Berorientasi Objek,A,Praktikum,3,1,"Tomas Leonardo, S.T., M.T.I.",Sem 3-A,47,,,asumsi
+55,1DCP213032P,Prak. Pemrograman Berorientasi Objek,B,Praktikum,3,1,"Purmasari, S.T., M.T.",Sem 3-B,46,,,asumsi
+56,1DCP313032P,Prak. Jaringan Komputer,A,Praktikum,3,1,"Liyando Hermawan Hasibuan, S.T., M.Kom.",Sem 3-A,47,,,asumsi
+57,1DCP313032P,Prak. Jaringan Komputer,B,Praktikum,3,1,"Christian Novan, M.Eng",Sem 3-B,47,,,asumsi
+58,1DCP571032P,Prak. Basis Data I,A,Praktikum,3,1,"Christian Novan, M.Eng",Sem 3-A,47,,,asumsi
+59,1DCP571032P,Prak. Basis Data I,B,Praktikum,3,1,"Nova Noor Kamala Sari, S.T., M.Kom.",Sem 3-B,46,,,asumsi
+60,1DCP925032P,Prak. Pengolahan Citra Digital,A,Praktikum,5,1,"Novera Kristianti, S.T., M.T.",Sem 5-A,44,,,asumsi
+61,1DCP925032P,Prak. Pengolahan Citra Digital,B,Praktikum,5,1,"Tomas Leonardo, S.T., M.T.I.",Sem 5-B,44,,,asumsi
